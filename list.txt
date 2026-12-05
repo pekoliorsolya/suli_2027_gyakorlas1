@@ -35,3 +35,6 @@ batteries
 
 Neighbour's list:
 lighter
+
+Dorka
+book
